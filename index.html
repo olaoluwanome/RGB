@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGB COLORS</title>
+</head>
+<style>
+    * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+main {
+  width: 300px;
+  height: 200px;
+  background-color: rgba(104, 104, 104, 0.301);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 30px;
+}
+</style>
+<body>
+   <main>
+     <button onclick="colorRGB()"> generate colors </button>
+   </main>
+</body>
+
+</html>
+<script>
+    function colorRGB(params) {
+        document.body.style.background =`rgb(${Math.floor(Math.random()* 256)},
+        ${Math.floor(Math.random()* 256)},${Math.floor(Math.random()* 256)})`;
+    console.log(colorRGB);
+    
+    }
+</script>
